@@ -1,0 +1,23 @@
+{
+  "@@locale": "en",
+  "appTitle": "Meri Dukan",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "bootstrapReady": "Application ready",
+  "@bootstrapReady": {
+    "description": "Shown when bootstrap completes successfully"
+  },
+  "environmentLabel": "Environment",
+  "@environmentLabel": {
+    "description": "Label for environment badge"
+  },
+  "databaseReady": "Database ready",
+  "@databaseReady": {
+    "description": "Shown when database is initialized"
+  },
+  "schemaVersionLabel": "Schema version",
+  "@schemaVersionLabel": {
+    "description": "Label for database schema version"
+  }
+}

@@ -1,1 +1,6 @@
 include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - lib/core/database/collections/*.g.dart
+    - lib/core/l10n/generated/**

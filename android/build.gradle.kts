@@ -15,6 +15,26 @@ subprojects {
     val newSubprojectBuildDir: Directory = newBuildDir.dir(project.name)
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
+
+// Workaround for plugins (e.g. isar_flutter_libs) missing namespace with AGP 8+
+subprojects {
+    pluginManager.withPlugin("com.android.library") {
+        extensions.configure<com.android.build.gradle.LibraryExtension> {
+            if (namespace.isNullOrBlank()) {
+                val manifest = project.file("src/main/AndroidManifest.xml")
+                if (manifest.exists()) {
+                    val packageName = manifest.readText()
+                        .substringAfter("package=\"")
+                        .substringBefore("\"")
+                    if (packageName.isNotBlank()) {
+                        namespace = packageName
+                    }
+                }
+            }
+        }
+    }
+}
+
 subprojects {
     project.evaluationDependsOn(":app")
 }
