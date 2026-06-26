@@ -8,7 +8,7 @@ import 'package:meri_dukan/core/logging/app_logger.dart';
 import 'package:meri_dukan/features/bootstrap/data/bootstrap_repository.dart';
 
 void main() {
-  testWidgets('MeriDukanApp builds with overridden providers', (tester) async {
+  testWidgets('MeriDukanApp shows design system gallery', (tester) async {
     final config = AppConfig(
       appName: 'Meri Dukan',
       environment: AppEnvironment.development,
@@ -30,7 +30,8 @@ void main() {
     );
 
     await tester.pumpAndSettle();
-    expect(find.text('Meri Dukan'), findsOneWidget);
+    expect(find.text('Design System'), findsOneWidget);
+    expect(find.text('Application ready'), findsOneWidget);
   });
 }
 

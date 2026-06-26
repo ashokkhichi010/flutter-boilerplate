@@ -123,6 +123,216 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Schema version'**
   String get schemaVersionLabel;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navProducts.
+  ///
+  /// In en, this message translates to:
+  /// **'Products'**
+  String get navProducts;
+
+  /// No description provided for @navSell.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell'**
+  String get navSell;
+
+  /// No description provided for @navCustomers.
+  ///
+  /// In en, this message translates to:
+  /// **'Customers'**
+  String get navCustomers;
+
+  /// No description provided for @navMore.
+  ///
+  /// In en, this message translates to:
+  /// **'More'**
+  String get navMore;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @confirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm'**
+  String get confirm;
+
+  /// No description provided for @ok.
+  ///
+  /// In en, this message translates to:
+  /// **'OK'**
+  String get ok;
+
+  /// No description provided for @designSystemTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Design System'**
+  String get designSystemTitle;
+
+  /// No description provided for @sectionColors.
+  ///
+  /// In en, this message translates to:
+  /// **'Colors'**
+  String get sectionColors;
+
+  /// No description provided for @sectionTypography.
+  ///
+  /// In en, this message translates to:
+  /// **'Typography'**
+  String get sectionTypography;
+
+  /// No description provided for @sectionButtons.
+  ///
+  /// In en, this message translates to:
+  /// **'Buttons'**
+  String get sectionButtons;
+
+  /// No description provided for @sectionInputs.
+  ///
+  /// In en, this message translates to:
+  /// **'Inputs'**
+  String get sectionInputs;
+
+  /// No description provided for @sectionCards.
+  ///
+  /// In en, this message translates to:
+  /// **'Cards'**
+  String get sectionCards;
+
+  /// No description provided for @sectionNavigation.
+  ///
+  /// In en, this message translates to:
+  /// **'Navigation'**
+  String get sectionNavigation;
+
+  /// No description provided for @sectionOverlays.
+  ///
+  /// In en, this message translates to:
+  /// **'Dialogs & Sheets'**
+  String get sectionOverlays;
+
+  /// No description provided for @sectionMisc.
+  ///
+  /// In en, this message translates to:
+  /// **'Miscellaneous'**
+  String get sectionMisc;
+
+  /// No description provided for @searchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search products...'**
+  String get searchHint;
+
+  /// No description provided for @demoDialogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm action'**
+  String get demoDialogTitle;
+
+  /// No description provided for @demoDialogMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'This is a themed confirmation dialog.'**
+  String get demoDialogMessage;
+
+  /// No description provided for @demoSheetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Action sheet'**
+  String get demoSheetTitle;
+
+  /// No description provided for @demoSheetBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This is a themed bottom sheet with a handle bar.'**
+  String get demoSheetBody;
+
+  /// No description provided for @demoEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No items yet'**
+  String get demoEmptyTitle;
+
+  /// No description provided for @demoEmptyDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your first product to get started.'**
+  String get demoEmptyDescription;
+
+  /// No description provided for @demoAddItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Add item'**
+  String get demoAddItem;
+
+  /// No description provided for @toggleTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Toggle theme'**
+  String get toggleTheme;
+
+  /// No description provided for @showDialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Show dialog'**
+  String get showDialog;
+
+  /// No description provided for @showSheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Show sheet'**
+  String get showSheet;
+
+  /// No description provided for @primary.
+  ///
+  /// In en, this message translates to:
+  /// **'Primary'**
+  String get primary;
+
+  /// No description provided for @secondary.
+  ///
+  /// In en, this message translates to:
+  /// **'Secondary'**
+  String get secondary;
+
+  /// No description provided for @ghost.
+  ///
+  /// In en, this message translates to:
+  /// **'Ghost'**
+  String get ghost;
+
+  /// No description provided for @danger.
+  ///
+  /// In en, this message translates to:
+  /// **'Danger'**
+  String get danger;
+
+  /// No description provided for @sampleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Product name'**
+  String get sampleLabel;
+
+  /// No description provided for @sampleHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter product name'**
+  String get sampleHint;
+
+  /// No description provided for @sampleHelper.
+  ///
+  /// In en, this message translates to:
+  /// **'Helper text goes here'**
+  String get sampleHelper;
 }
 
 class _AppLocalizationsDelegate
