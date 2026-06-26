@@ -31,6 +31,23 @@ subprojects {
                     }
                 }
             }
+
+            val targetCompileSdk = 35
+            if (compileSdk == null || compileSdk!! < targetCompileSdk) {
+                compileSdk = targetCompileSdk
+            }
+        }
+    }
+}
+
+// Legacy plugin build.gradle files can reset compileSdk after withPlugin (isar uses 30)
+subprojects {
+    afterEvaluate {
+        extensions.findByType(com.android.build.gradle.LibraryExtension::class.java)?.let { ext ->
+            val targetCompileSdk = 35
+            if (ext.compileSdk == null || ext.compileSdk!! < targetCompileSdk) {
+                ext.compileSdk = targetCompileSdk
+            }
         }
     }
 }
