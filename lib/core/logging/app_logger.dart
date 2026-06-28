@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:logger/logger.dart';
 
-import 'package:meri_dukan/core/config/app_config.dart';
+import 'package:my_app/core/config/app_config.dart';
 
 class AppLogger {
   AppLogger(AppConfig config) : _logger = _createLogger(config);

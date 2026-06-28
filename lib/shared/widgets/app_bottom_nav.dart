@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
-import 'package:meri_dukan/app/theme/app_typography.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
+import 'package:my_app/app/theme/app_typography.dart';
 
-enum AppNavTab { home, products, sell, customers, more }
+enum AppNavTab { home, item1, item2, item3, more }
 
 class AppBottomNav extends StatelessWidget {
   const AppBottomNav({
@@ -33,13 +33,15 @@ class AppBottomNav extends StatelessWidget {
       ),
       child: Row(
         children: AppNavTab.values.map((tab) {
-          if (tab == AppNavTab.sell) {
-            return Expanded(child: _SellTab(
-              label: l[tab] ?? 'Sell',
-              active: active == tab,
-              cartCount: cartCount,
-              onTap: () => onChanged(tab),
-            ));
+          if (tab == AppNavTab.item2) {
+            return Expanded(
+              child: _Item2Tab(
+                label: l[tab] ?? 'item2',
+                active: active == tab,
+                cartCount: cartCount,
+                onTap: () => onChanged(tab),
+              ),
+            );
           }
           return Expanded(
             child: _NavItem(
@@ -57,9 +59,9 @@ class AppBottomNav extends StatelessWidget {
   IconData _iconFor(AppNavTab tab) {
     return switch (tab) {
       AppNavTab.home => Icons.home_outlined,
-      AppNavTab.products => Icons.inventory_2_outlined,
-      AppNavTab.sell => Icons.shopping_cart_outlined,
-      AppNavTab.customers => Icons.people_outline,
+      AppNavTab.item1 => Icons.inventory_2_outlined,
+      AppNavTab.item2 => Icons.shopping_cart_outlined,
+      AppNavTab.item3 => Icons.people_outline,
       AppNavTab.more => Icons.more_horiz,
     };
   }
@@ -67,9 +69,9 @@ class AppBottomNav extends StatelessWidget {
   String _defaultLabel(AppNavTab tab) {
     return switch (tab) {
       AppNavTab.home => 'Home',
-      AppNavTab.products => 'Products',
-      AppNavTab.sell => 'Sell',
-      AppNavTab.customers => 'Customers',
+      AppNavTab.item1 => 'item1',
+      AppNavTab.item2 => 'item2',
+      AppNavTab.item3 => 'item3',
       AppNavTab.more => 'More',
     };
   }
@@ -116,8 +118,8 @@ class _NavItem extends StatelessWidget {
   }
 }
 
-class _SellTab extends StatelessWidget {
-  const _SellTab({
+class _Item2Tab extends StatelessWidget {
+  const _Item2Tab({
     required this.label,
     required this.active,
     required this.cartCount,

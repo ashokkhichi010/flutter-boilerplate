@@ -1,3 +1,3 @@
-# meri_dukan
+# my_app
 
 A new Flutter project.

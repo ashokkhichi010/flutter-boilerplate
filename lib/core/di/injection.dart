@@ -1,9 +1,9 @@
 import 'package:get_it/get_it.dart';
 import 'package:isar/isar.dart';
 
-import 'package:meri_dukan/core/config/app_config.dart';
-import 'package:meri_dukan/core/database/isar_database.dart';
-import 'package:meri_dukan/core/logging/app_logger.dart';
+import 'package:my_app/core/config/app_config.dart';
+import 'package:my_app/core/database/isar_database.dart';
+import 'package:my_app/core/logging/app_logger.dart';
 
 final GetIt sl = GetIt.instance;
 

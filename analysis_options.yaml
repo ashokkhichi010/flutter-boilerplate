@@ -4,3 +4,4 @@ analyzer:
   exclude:
     - lib/core/database/collections/*.g.dart
     - lib/core/l10n/generated/**
+    - lib/features/**/collections/*.g.dart

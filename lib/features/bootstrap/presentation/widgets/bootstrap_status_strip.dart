@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:meri_dukan/app/providers/core_providers.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/core/l10n/generated/app_localizations.dart';
-import 'package:meri_dukan/shared/widgets/app_card.dart';
+import 'package:my_app/app/providers/core_providers.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/core/l10n/generated/app_localizations.dart';
+import 'package:my_app/shared/widgets/app_card.dart';
 
 class BootstrapStatusStrip extends ConsumerWidget {
   const BootstrapStatusStrip({super.key});
@@ -64,11 +64,7 @@ class BootstrapStatusStrip extends ConsumerWidget {
 }
 
 class _Row extends StatelessWidget {
-  const _Row({
-    required this.icon,
-    required this.label,
-    required this.value,
-  });
+  const _Row({required this.icon, required this.label, required this.value});
 
   final IconData icon;
   final String label;

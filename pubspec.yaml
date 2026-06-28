@@ -1,5 +1,5 @@
-name: meri_dukan
-description: "Meri Dukan - local-first kirana store management."
+name: my_app
+description: "My App - local-first kirana store management."
 publish_to: 'none'
 version: 0.1.0+1
 

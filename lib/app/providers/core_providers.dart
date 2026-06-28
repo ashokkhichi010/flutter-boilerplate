@@ -1,10 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:isar/isar.dart';
 
-import 'package:meri_dukan/core/config/app_config.dart';
-import 'package:meri_dukan/core/di/injection.dart';
-import 'package:meri_dukan/core/logging/app_logger.dart';
-import 'package:meri_dukan/features/bootstrap/data/bootstrap_repository.dart';
+import 'package:my_app/core/config/app_config.dart';
+import 'package:my_app/core/di/injection.dart';
+import 'package:my_app/core/logging/app_logger.dart';
+import 'package:my_app/features/bootstrap/data/bootstrap_repository.dart';
 
 final appConfigProvider = Provider<AppConfig>((ref) => sl<AppConfig>());
 

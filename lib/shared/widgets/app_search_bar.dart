@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
 
 class AppSearchBar extends StatefulWidget {
   const AppSearchBar({

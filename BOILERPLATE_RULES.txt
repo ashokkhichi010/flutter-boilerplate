@@ -1,0 +1,296 @@
+=========================================================
+FLUTTER MODULAR BOILERPLATE RULES
+Version 1.0
+=========================================================
+
+PURPOSE
+
+This boilerplate is a reusable Flutter foundation for building
+local-first mobile apps with a clean modular architecture.
+
+It is not a feature app by itself.
+
+It is a development framework that should make future apps
+faster, safer, and easier to maintain.
+
+=========================================================
+1. CORE DEVELOPMENT PRINCIPLES
+=========================================================
+
+1. Keep UI, business logic, and data access separate.
+2. Never put database logic inside widgets.
+3. Never put business rules inside UI components.
+4. Every feature must be independently maintainable.
+5. Every module must own its own state, logic, and data flow.
+6. Keep files small and focused on one responsibility.
+7. Prefer composition over duplication.
+8. Prefer explicit contracts over hidden coupling.
+9. Build for local-first first, API-ready second.
+10. Do not break the boilerplate structure for quick fixes.
+
+=========================================================
+2. ARCHITECTURE RULES
+=========================================================
+
+The boilerplate must follow a modular layered structure:
+
+- Presentation layer
+- Application layer
+- Domain layer
+- Data layer
+
+Presentation Layer
+- Screens
+- Widgets
+- Dialogs
+- Bottom sheets
+- Navigation
+
+Application Layer
+- Providers
+- Controllers
+- Use cases
+- State orchestration
+
+Domain Layer
+- Entities
+- Repository contracts
+- Pure business rules
+
+Data Layer
+- Local database models
+- Repository implementations
+- Mappers
+- Seed data
+- Import/export adapters
+
+The presentation layer must never talk directly to the database.
+The data layer must never control UI state.
+
+=========================================================
+3. STATE MANAGEMENT RULES
+=========================================================
+
+Use Riverpod for feature state.
+
+Use get_it only for app-wide singletons such as:
+- database instance
+- logger
+- configuration
+- backup service
+- barcode service
+- export/import service
+
+Rules:
+- feature state belongs to Riverpod
+- shared service objects belong to get_it
+- avoid direct widget state for business data
+- use state notifiers/controllers for multi-step flows
+
+=========================================================
+4. LOCAL DATABASE RULES
+=========================================================
+
+The app is local-first.
+
+Preferred storage:
+- Isar
+- Hive only if Isar is unsuitable for a specific case
+
+Rules:
+- all data is stored locally by default
+- app must work offline
+- do not require login for MVP
+- do not require backend for MVP
+- do not assume cloud availability
+- every write must be durable and recoverable
+
+Local storage should support:
+- seed data
+- backup
+- restore
+- migration
+- versioned schemas
+
+=========================================================
+5. REPOSITORY RULES
+=========================================================
+
+Each feature must define repository contracts in domain layer.
+
+Each repository implementation must live in data layer.
+
+Rules:
+- UI must not call repositories directly
+- widgets must not query data sources
+- use cases should talk to repository interfaces
+- repository interfaces should be stable
+- repository implementations can change later without changing UI
+
+This is the main rule that allows future API migration.
+
+=========================================================
+6. UI RULES
+=========================================================
+
+UI must remain clean and reusable.
+
+Rules:
+- use shared UI components for repeated patterns
+- use consistent spacing and typography
+- keep empty states friendly and clear
+- make forms mobile-friendly
+- use bottom sheets for quick actions when suitable
+- use dialogs only when confirmation is required
+
+No UI component should know database internals.
+No screen should contain feature business rules.
+
+=========================================================
+7. NAVIGATION RULES
+=========================================================
+
+Navigation should be module aware.
+
+Rules:
+- use a central router
+- keep route definitions organized by feature
+- avoid deeply nested navigation spaghetti
+- use named routes or typed route helpers
+- do not allow arbitrary screen jumps across modules
+
+The app shell should stay stable even as modules grow.
+
+=========================================================
+8. THEME AND I18N RULES
+=========================================================
+
+Theme and localization are app-wide concerns.
+
+Rules:
+- use a central theme system
+- support light and dark modes
+- keep colors tokenized
+- keep text strings externalized
+- support Hindi and English by default
+- avoid hardcoded user-facing strings in widgets
+
+Typography, spacing, radius, and colors should come from shared tokens.
+
+=========================================================
+9. IMPORT / EXPORT RULES
+=========================================================
+
+Import/export is a core feature.
+
+Rules:
+- export must include all required local data
+- import must validate schema before writing
+- import must not silently corrupt existing data
+- restore must support version checks
+- backup files must be versioned
+- conflicts must be handled intentionally
+
+Backup and restore must be safe, explicit, and recoverable.
+
+=========================================================
+10. TESTING RULES
+=========================================================
+
+Every module should be testable.
+
+Minimum tests:
+- repository tests
+- use-case tests
+- provider tests
+- widget tests for key screens
+- import/export validation tests
+
+Rules:
+- business logic must be testable without UI
+- database logic must be testable without network
+- screen flows should be testable through navigation or state tests
+
+=========================================================
+11. CHANGE MANAGEMENT RULES
+=========================================================
+
+When extending the boilerplate:
+
+1. First identify the owning module.
+2. Add models and contracts.
+3. Add use cases.
+4. Add repository implementation.
+5. Add providers/controllers.
+6. Add UI only after logic is ready.
+7. Add tests before refactoring the feature.
+
+Never start by editing random screens first.
+
+=========================================================
+12. FUTURE API RULES
+=========================================================
+
+This boilerplate must remain API-ready.
+
+Rules:
+- do not place API calls in widgets
+- do not hardcode network assumptions into UI
+- repositories should be swappable later
+- local repository and remote repository should follow the same contract
+- migration from local-first to sync-enabled should not require a rewrite
+
+Local-first today.
+API-ready tomorrow.
+
+=========================================================
+13. CODING STYLE RULES
+=========================================================
+
+- use meaningful names
+- avoid abbreviations unless standard
+- prefer small widgets
+- avoid giant files
+- keep logic readable
+- comment only where needed
+- prefer clarity over cleverness
+- do not duplicate validation logic
+- centralize constants
+- centralize formatting utilities
+
+=========================================================
+14. DO NOT DO
+=========================================================
+
+- do not merge modules for convenience
+- do not put business logic in widgets
+- do not introduce backend dependencies for MVP
+- do not hardcode seed data in screens
+- do not bypass repositories
+- do not refactor the entire boilerplate for a single feature request
+
+=========================================================
+15. DEFAULT BOILERPLATE BEHAVIOR
+=========================================================
+
+When starting a new app from this boilerplate:
+
+- create app shell
+- load theme
+- load locale
+- initialize local database
+- check onboarding state
+- offer starter data import
+- open dashboard
+- keep all modules isolated
+
+=========================================================
+16. FINAL RULE
+=========================================================
+
+This boilerplate is a long-term foundation.
+
+Every new feature must fit the structure.
+If a feature does not fit the structure,
+the feature must be adapted — not the boilerplate.
+=========================================================

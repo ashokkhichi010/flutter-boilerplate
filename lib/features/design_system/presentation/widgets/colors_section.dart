@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
-import 'package:meri_dukan/core/l10n/generated/app_localizations.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
+import 'package:my_app/core/l10n/generated/app_localizations.dart';
 
 class ColorsSection extends StatelessWidget {
   const ColorsSection({super.key});
@@ -28,7 +28,9 @@ class ColorsSection extends StatelessWidget {
       child: Wrap(
         spacing: AppSpacing.sm,
         runSpacing: AppSpacing.sm,
-        children: swatches.map((s) => _Swatch(label: s.$1, color: s.$2)).toList(),
+        children: swatches
+            .map((s) => _Swatch(label: s.$1, color: s.$2))
+            .toList(),
       ),
     );
   }

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
-import 'package:meri_dukan/app/theme/app_typography.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
+import 'package:my_app/app/theme/app_typography.dart';
 
 class AppDivider extends StatelessWidget {
   const AppDivider({super.key, this.label});

@@ -1,7 +1,7 @@
 import 'package:isar/isar.dart';
 
-import 'package:meri_dukan/core/database/collections/app_meta.dart';
-import 'package:meri_dukan/shared/constants/app_constants.dart';
+import 'package:my_app/core/database/collections/app_meta.dart';
+import 'package:my_app/shared/constants/app_constants.dart';
 
 abstract class BootstrapRepository {
   Future<String?> getSchemaVersion();

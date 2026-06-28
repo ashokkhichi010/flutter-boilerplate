@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:meri_dukan/app/providers/core_providers.dart';
-import 'package:meri_dukan/core/l10n/generated/app_localizations.dart';
+import 'package:my_app/app/providers/core_providers.dart';
+import 'package:my_app/core/l10n/generated/app_localizations.dart';
 
 class BootstrapScreen extends ConsumerWidget {
   const BootstrapScreen({super.key});
@@ -34,16 +34,16 @@ class BootstrapScreen extends ConsumerWidget {
               Text(
                 l10n.appTitle,
                 style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                      fontWeight: FontWeight.w600,
-                    ),
+                  fontWeight: FontWeight.w600,
+                ),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 8),
               Text(
                 l10n.bootstrapReady,
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      color: Theme.of(context).colorScheme.primary,
-                    ),
+                  color: Theme.of(context).colorScheme.primary,
+                ),
               ),
               const SizedBox(height: 32),
               _StatusCard(

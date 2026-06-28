@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import 'package:meri_dukan/app/providers/core_providers.dart';
-import 'package:meri_dukan/features/design_system/presentation/screens/design_system_screen.dart';
+import 'package:my_app/app/providers/core_providers.dart';
+import 'package:my_app/features/design_system/presentation/screens/design_system_screen.dart';
 
 final goRouterProvider = Provider<GoRouter>((ref) {
   final logger = ref.watch(appLoggerProvider);

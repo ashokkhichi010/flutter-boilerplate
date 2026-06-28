@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_radius.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_radius.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
 
 class AppHeader extends StatelessWidget implements PreferredSizeWidget {
   const AppHeader({
@@ -38,9 +38,7 @@ class AppHeader extends StatelessWidget implements PreferredSizeWidget {
                 icon: Icon(Icons.arrow_back, color: foreground, size: 20),
                 style: IconButton.styleFrom(
                   minimumSize: const Size(36, 36),
-                  shape: RoundedRectangleBorder(
-                    borderRadius: AppRadius.xlAll,
-                  ),
+                  shape: RoundedRectangleBorder(borderRadius: AppRadius.xlAll),
                 ),
               ),
             Expanded(

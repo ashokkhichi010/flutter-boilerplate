@@ -1,14 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_radius.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
+import 'package:my_app/app/theme/app_radius.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
 
 class AppCard extends StatelessWidget {
-  const AppCard({
-    super.key,
-    required this.child,
-    this.padding,
-    this.onTap,
-  });
+  const AppCard({super.key, required this.child, this.padding, this.onTap});
 
   final Widget child;
   final EdgeInsetsGeometry? padding;

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:meri_dukan/app/providers/theme_provider.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/core/l10n/generated/app_localizations.dart';
-import 'package:meri_dukan/shared/widgets/app_bottom_sheet.dart';
-import 'package:meri_dukan/shared/widgets/app_button.dart';
-import 'package:meri_dukan/shared/widgets/app_dialog.dart';
-import 'package:meri_dukan/shared/widgets/app_divider.dart';
-import 'package:meri_dukan/shared/widgets/app_segmented_control.dart';
+import 'package:my_app/app/providers/theme_provider.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/core/l10n/generated/app_localizations.dart';
+import 'package:my_app/shared/widgets/app_bottom_sheet.dart';
+import 'package:my_app/shared/widgets/app_button.dart';
+import 'package:my_app/shared/widgets/app_dialog.dart';
+import 'package:my_app/shared/widgets/app_divider.dart';
+import 'package:my_app/shared/widgets/app_segmented_control.dart';
 
 class OverlaysSection extends ConsumerWidget {
   const OverlaysSection({super.key});
@@ -19,7 +19,10 @@ class OverlaysSection extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(l10n.sectionOverlays, style: Theme.of(context).textTheme.titleMedium),
+        Text(
+          l10n.sectionOverlays,
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
         const SizedBox(height: AppSpacing.md),
         Wrap(
           spacing: AppSpacing.sm,
@@ -52,8 +55,11 @@ class OverlaysSection extends ConsumerWidget {
               variant: AppButtonVariant.ghost,
               onPressed: () {
                 final current = ref.read(themeModeProvider);
-                ref.read(themeModeProvider.notifier).state =
-                    current == ThemeMode.dark ? ThemeMode.light : ThemeMode.dark;
+                ref
+                    .read(themeModeProvider.notifier)
+                    .state = current == ThemeMode.dark
+                    ? ThemeMode.light
+                    : ThemeMode.dark;
               },
             ),
           ],

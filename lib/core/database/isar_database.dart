@@ -1,10 +1,10 @@
 import 'package:isar/isar.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'package:meri_dukan/core/config/app_config.dart';
-import 'package:meri_dukan/core/database/collections/app_meta.dart';
-import 'package:meri_dukan/core/logging/app_logger.dart';
-import 'package:meri_dukan/shared/constants/app_constants.dart';
+import 'package:my_app/core/config/app_config.dart';
+import 'package:my_app/core/database/collections/app_meta.dart';
+import 'package:my_app/core/logging/app_logger.dart';
+import 'package:my_app/shared/constants/app_constants.dart';
 
 Future<Isar> openIsar({
   required AppConfig config,
@@ -32,9 +32,7 @@ Future<void> _seedIfNeeded({
       .findFirst();
 
   if (existing != null) {
-    logger.debug(
-      'Schema version already seeded: ${existing.value}',
-    );
+    logger.debug('Schema version already seeded: ${existing.value}');
     return;
   }
 
@@ -47,7 +45,5 @@ Future<void> _seedIfNeeded({
     await isar.appMetas.put(meta);
   });
 
-  logger.info(
-    'Seeded schema version ${AppConstants.currentSchemaVersion}',
-  );
+  logger.info('Seeded schema version ${AppConstants.currentSchemaVersion}');
 }

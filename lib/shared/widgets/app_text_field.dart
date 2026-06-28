@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
 
 class AppTextField extends StatelessWidget {
   const AppTextField({
@@ -71,14 +71,20 @@ class AppTextField extends StatelessWidget {
                     child: prefix,
                   )
                 : null,
-            prefixIconConstraints: const BoxConstraints(minWidth: 0, minHeight: 0),
+            prefixIconConstraints: const BoxConstraints(
+              minWidth: 0,
+              minHeight: 0,
+            ),
             suffixIcon: suffix != null
                 ? Padding(
                     padding: const EdgeInsets.only(right: 12),
                     child: suffix,
                   )
                 : null,
-            suffixIconConstraints: const BoxConstraints(minWidth: 0, minHeight: 0),
+            suffixIconConstraints: const BoxConstraints(
+              minWidth: 0,
+              minHeight: 0,
+            ),
             fillColor: ext.inputBackground,
           ),
         ),

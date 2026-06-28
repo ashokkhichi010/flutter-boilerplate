@@ -6,6 +6,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_en.dart';
+import 'app_localizations_hi.dart';
 
 // ignore_for_file: type=lint
 
@@ -92,12 +93,15 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('en')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('en'),
+    Locale('hi'),
+  ];
 
   /// Application title
   ///
   /// In en, this message translates to:
-  /// **'Meri Dukan'**
+  /// **'My App'**
   String get appTitle;
 
   /// Shown when bootstrap completes successfully
@@ -130,23 +134,23 @@ abstract class AppLocalizations {
   /// **'Home'**
   String get navHome;
 
-  /// No description provided for @navProducts.
+  /// No description provided for @navItem1.
   ///
   /// In en, this message translates to:
-  /// **'Products'**
-  String get navProducts;
+  /// **'item1'**
+  String get navItem1;
 
-  /// No description provided for @navSell.
+  /// No description provided for @navItem2.
   ///
   /// In en, this message translates to:
-  /// **'Sell'**
-  String get navSell;
+  /// **'item2'**
+  String get navItem2;
 
-  /// No description provided for @navCustomers.
+  /// No description provided for @navItem3.
   ///
   /// In en, this message translates to:
-  /// **'Customers'**
-  String get navCustomers;
+  /// **'item3'**
+  String get navItem3;
 
   /// No description provided for @navMore.
   ///
@@ -229,7 +233,7 @@ abstract class AppLocalizations {
   /// No description provided for @searchHint.
   ///
   /// In en, this message translates to:
-  /// **'Search products...'**
+  /// **'Search items...'**
   String get searchHint;
 
   /// No description provided for @demoDialogTitle.
@@ -265,7 +269,7 @@ abstract class AppLocalizations {
   /// No description provided for @demoEmptyDescription.
   ///
   /// In en, this message translates to:
-  /// **'Add your first product to get started.'**
+  /// **'Add your first item to get started.'**
   String get demoEmptyDescription;
 
   /// No description provided for @demoAddItem.
@@ -319,13 +323,13 @@ abstract class AppLocalizations {
   /// No description provided for @sampleLabel.
   ///
   /// In en, this message translates to:
-  /// **'Product name'**
+  /// **'item name'**
   String get sampleLabel;
 
   /// No description provided for @sampleHint.
   ///
   /// In en, this message translates to:
-  /// **'Enter product name'**
+  /// **'Enter item name'**
   String get sampleHint;
 
   /// No description provided for @sampleHelper.
@@ -346,7 +350,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en'].contains(locale.languageCode);
+      <String>['en', 'hi'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -357,6 +361,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
   switch (locale.languageCode) {
     case 'en':
       return AppLocalizationsEn();
+    case 'hi':
+      return AppLocalizationsHi();
   }
 
   throw FlutterError(

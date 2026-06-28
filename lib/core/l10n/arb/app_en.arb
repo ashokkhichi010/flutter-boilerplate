@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "Meri Dukan",
+  "appTitle": "My App",
   "@appTitle": {
     "description": "Application title"
   },
@@ -21,9 +21,9 @@
     "description": "Label for database schema version"
   },
   "navHome": "Home",
-  "navProducts": "Products",
-  "navSell": "Sell",
-  "navCustomers": "Customers",
+  "navItem1": "item1",
+  "navItem2": "item2",
+  "navItem3": "item3",
   "navMore": "More",
   "cancel": "Cancel",
   "confirm": "Confirm",
@@ -37,13 +37,13 @@
   "sectionNavigation": "Navigation",
   "sectionOverlays": "Dialogs & Sheets",
   "sectionMisc": "Miscellaneous",
-  "searchHint": "Search products...",
+  "searchHint": "Search items...",
   "demoDialogTitle": "Confirm action",
   "demoDialogMessage": "This is a themed confirmation dialog.",
   "demoSheetTitle": "Action sheet",
   "demoSheetBody": "This is a themed bottom sheet with a handle bar.",
   "demoEmptyTitle": "No items yet",
-  "demoEmptyDescription": "Add your first product to get started.",
+  "demoEmptyDescription": "Add your first item to get started.",
   "demoAddItem": "Add item",
   "toggleTheme": "Toggle theme",
   "showDialog": "Show dialog",
@@ -52,7 +52,7 @@
   "secondary": "Secondary",
   "ghost": "Ghost",
   "danger": "Danger",
-  "sampleLabel": "Product name",
-  "sampleHint": "Enter product name",
+  "sampleLabel": "item name",
+  "sampleHint": "Enter item name",
   "sampleHelper": "Helper text goes here"
 }

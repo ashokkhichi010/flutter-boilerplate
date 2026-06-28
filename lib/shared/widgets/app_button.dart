@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_radius.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
-import 'package:meri_dukan/app/theme/app_typography.dart';
+import 'package:my_app/app/theme/app_radius.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
+import 'package:my_app/app/theme/app_typography.dart';
 
 enum AppButtonVariant { primary, secondary, ghost, danger }
 
@@ -35,9 +35,18 @@ class AppButton extends StatelessWidget {
     final colors = _resolveColors(theme, ext);
 
     final padding = switch (size) {
-      AppButtonSize.sm => const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-      AppButtonSize.md => const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-      AppButtonSize.lg => const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
+      AppButtonSize.sm => const EdgeInsets.symmetric(
+        horizontal: 12,
+        vertical: 8,
+      ),
+      AppButtonSize.md => const EdgeInsets.symmetric(
+        horizontal: 16,
+        vertical: 12,
+      ),
+      AppButtonSize.lg => const EdgeInsets.symmetric(
+        horizontal: 20,
+        vertical: 14,
+      ),
     };
 
     final fontSize = switch (size) {

@@ -2,14 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
-import 'package:meri_dukan/app/providers/core_providers.dart';
-import 'package:meri_dukan/app/providers/theme_provider.dart';
-import 'package:meri_dukan/app/router/app_router.dart';
-import 'package:meri_dukan/app/theme/app_theme.dart';
-import 'package:meri_dukan/core/l10n/generated/app_localizations.dart';
+import 'package:my_app/app/providers/core_providers.dart';
+import 'package:my_app/app/providers/theme_provider.dart';
+import 'package:my_app/app/router/app_router.dart';
+import 'package:my_app/app/theme/app_theme.dart';
+import 'package:my_app/core/l10n/generated/app_localizations.dart';
 
-class MeriDukanApp extends ConsumerWidget {
-  const MeriDukanApp({super.key});
+class MyApp extends ConsumerWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/shared/widgets/app_button.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/shared/widgets/app_button.dart';
 
 class AppDialog {
   AppDialog._();

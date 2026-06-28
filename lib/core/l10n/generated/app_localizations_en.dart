@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Meri Dukan';
+  String get appTitle => 'My App';
 
   @override
   String get bootstrapReady => 'Application ready';
@@ -27,13 +27,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navHome => 'Home';
 
   @override
-  String get navProducts => 'Products';
+  String get navItem1 => 'item1';
 
   @override
-  String get navSell => 'Sell';
+  String get navItem2 => 'item2';
 
   @override
-  String get navCustomers => 'Customers';
+  String get navItem3 => 'item3';
 
   @override
   String get navMore => 'More';
@@ -75,7 +75,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sectionMisc => 'Miscellaneous';
 
   @override
-  String get searchHint => 'Search products...';
+  String get searchHint => 'Search items...';
 
   @override
   String get demoDialogTitle => 'Confirm action';
@@ -94,7 +94,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get demoEmptyTitle => 'No items yet';
 
   @override
-  String get demoEmptyDescription => 'Add your first product to get started.';
+  String get demoEmptyDescription => 'Add your first item to get started.';
 
   @override
   String get demoAddItem => 'Add item';
@@ -121,10 +121,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get danger => 'Danger';
 
   @override
-  String get sampleLabel => 'Product name';
+  String get sampleLabel => 'item name';
 
   @override
-  String get sampleHint => 'Enter product name';
+  String get sampleHint => 'Enter item name';
 
   @override
   String get sampleHelper => 'Helper text goes here';

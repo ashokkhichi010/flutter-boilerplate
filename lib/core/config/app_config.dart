@@ -66,12 +66,12 @@ class AppConfig {
 
   factory AppConfig.fromEnv() {
     return AppConfig(
-      appName: dotenv.env['APP_NAME'] ?? 'Meri Dukan',
+      appName: dotenv.env['APP_NAME'] ?? 'My App',
       environment: AppEnvironment.fromString(
         dotenv.env['APP_ENV'] ?? 'development',
       ),
       logLevel: LogLevel.fromString(dotenv.env['LOG_LEVEL'] ?? 'debug'),
-      isarDbName: dotenv.env['ISAR_DB_NAME'] ?? 'meri_dukan',
+      isarDbName: dotenv.env['ISAR_DB_NAME'] ?? 'my_app',
     );
   }
 

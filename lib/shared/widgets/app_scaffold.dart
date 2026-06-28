@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
-import 'package:meri_dukan/shared/widgets/app_bottom_nav.dart';
-import 'package:meri_dukan/shared/widgets/app_header.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
+import 'package:my_app/shared/widgets/app_bottom_nav.dart';
+import 'package:my_app/shared/widgets/app_header.dart';
 
 class AppScaffold extends StatelessWidget {
   const AppScaffold({

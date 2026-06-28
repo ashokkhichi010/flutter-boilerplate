@@ -1,16 +1,16 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:meri_dukan/app/app.dart';
-import 'package:meri_dukan/app/providers/core_providers.dart';
-import 'package:meri_dukan/core/config/app_config.dart';
-import 'package:meri_dukan/core/logging/app_logger.dart';
-import 'package:meri_dukan/features/bootstrap/data/bootstrap_repository.dart';
+import 'package:my_app/app/app.dart';
+import 'package:my_app/app/providers/core_providers.dart';
+import 'package:my_app/core/config/app_config.dart';
+import 'package:my_app/core/logging/app_logger.dart';
+import 'package:my_app/features/bootstrap/data/bootstrap_repository.dart';
 
 void main() {
-  testWidgets('MeriDukanApp shows design system gallery', (tester) async {
+  testWidgets('MyApp shows design system gallery', (tester) async {
     final config = AppConfig(
-      appName: 'Meri Dukan',
+      appName: 'My App',
       environment: AppEnvironment.development,
       logLevel: LogLevel.debug,
       isarDbName: 'test',
@@ -25,7 +25,7 @@ void main() {
             _FakeBootstrapRepository(),
           ),
         ],
-        child: const MeriDukanApp(),
+        child: const MyApp(),
       ),
     );
 

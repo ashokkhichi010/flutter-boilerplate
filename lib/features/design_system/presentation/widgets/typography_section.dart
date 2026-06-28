@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/app/theme/app_typography.dart';
-import 'package:meri_dukan/core/l10n/generated/app_localizations.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_typography.dart';
+import 'package:my_app/core/l10n/generated/app_localizations.dart';
 
 class TypographySection extends StatelessWidget {
   const TypographySection({super.key});

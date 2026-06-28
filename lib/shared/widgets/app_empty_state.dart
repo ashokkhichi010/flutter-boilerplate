@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:meri_dukan/app/theme/app_radius.dart';
-import 'package:meri_dukan/app/theme/app_spacing.dart';
-import 'package:meri_dukan/app/theme/app_theme_extension.dart';
+import 'package:my_app/app/theme/app_radius.dart';
+import 'package:my_app/app/theme/app_spacing.dart';
+import 'package:my_app/app/theme/app_theme_extension.dart';
 
 class AppEmptyState extends StatelessWidget {
   const AppEmptyState({
@@ -23,12 +23,10 @@ class AppEmptyState extends StatelessWidget {
     final ext = context.appTheme;
 
     return Padding(
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.xxl,
-        vertical: AppSpacing.huge,
-      ),
+      padding: const EdgeInsets.symmetric(horizontal: AppSpacing.huge),
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Container(
             width: 64,
